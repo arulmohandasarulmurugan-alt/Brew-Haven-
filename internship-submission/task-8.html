@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 8 - SCSS Styled Page</title>
+    <style>
+        /* Compiled from nested SCSS variables and component rules. */
+        :root { --coffee: #6f4e37; --cream: #f5ebe0; --caramel: #d4a373; --dark: #261a15; }
+        * { box-sizing: border-box; }
+        body { margin: 0; background: var(--cream); color: var(--dark); font-family: Arial, sans-serif; }
+        .hero { min-height: 62vh; display: grid; place-items: center; padding: 60px 20px; background: linear-gradient(135deg, rgba(38,26,21,.96), rgba(111,78,55,.85)); color: white; text-align: center; }
+        .hero__label { color: #ebc9a9; font-size: 12px; font-weight: bold; letter-spacing: 3px; text-transform: uppercase; }
+        .hero__title { max-width: 780px; margin: 18px auto; font: clamp(48px, 8vw, 88px)/.98 Georgia, serif; }
+        .hero__copy { max-width: 600px; margin: auto; color: rgba(255,255,255,.72); line-height: 1.8; }
+        .hero__button { display: inline-block; margin-top: 28px; padding: 14px 26px; border-radius: 30px; background: var(--caramel); color: var(--dark); text-decoration: none; font-weight: bold; }
+        .menu { max-width: 1050px; margin: auto; padding: 75px 20px; }
+        .menu__heading { color: var(--coffee); font: 45px Georgia, serif; text-align: center; }
+        .menu__grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 22px; }
+        .menu-card { padding: 28px; border-radius: 18px; background: white; box-shadow: 0 15px 40px rgba(65,40,25,.1); transition: transform .25s ease; }
+        .menu-card:hover { transform: translateY(-7px); }
+        .menu-card__icon { font-size: 38px; }
+        .menu-card__title { color: var(--coffee); font: 25px Georgia, serif; }
+        .menu-card__copy { color: #735f53; line-height: 1.7; }
+        .menu-card__price { color: var(--coffee); font-weight: bold; }
+        @media (max-width: 700px) { .menu__grid { grid-template-columns: 1fr; } }
+    </style>
+</head>
+<body>
+    <header class="hero"><div><p class="hero__label">Brew Haven Coffee Academy</p><h1 class="hero__title">Coffee crafted with purpose.</h1><p class="hero__copy">A polished responsive page demonstrating SCSS-style variables, nesting methodology, reusable BEM components, hover states, and media queries.</p><a class="hero__button" href="#menu">Explore the menu</a></div></header>
+    <main class="menu" id="menu"><h2 class="menu__heading">Signature collection</h2><div class="menu__grid"><article class="menu-card"><div class="menu-card__icon">☕</div><h3 class="menu-card__title">House Espresso</h3><p class="menu-card__copy">Chocolate, toasted almond, and a sweet caramel finish.</p><p class="menu-card__price">₹180</p></article><article class="menu-card"><div class="menu-card__icon">♨</div><h3 class="menu-card__title">Silk Cappuccino</h3><p class="menu-card__copy">Double espresso with perfectly textured steamed milk.</p><p class="menu-card__price">₹240</p></article><article class="menu-card"><div class="menu-card__icon">◉</div><h3 class="menu-card__title">Seasonal Pour-over</h3><p class="menu-card__copy">A rotating single origin, hand brewed to highlight clarity.</p><p class="menu-card__price">₹280</p></article></div></main>
+</body>
+</html>

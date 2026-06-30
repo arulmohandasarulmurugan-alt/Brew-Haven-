@@ -1,0 +1,9 @@
+.vscode/
+task *
+assets/*.png
+assets/images/
+edge-profile*/
+edge-validation-profile/
+validation-*.png
+preview*.png
+server-*.log

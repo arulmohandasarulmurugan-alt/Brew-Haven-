@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 6 - Form Validation</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 20px; background: #f5ebe0; color: #3d2b22; font-family: Arial, sans-serif; }
+        form { width: min(100%, 470px); padding: 38px; border-radius: 22px; background: white; box-shadow: 0 18px 55px rgba(65,40,25,.12); }
+        h1 { margin-top: 0; color: #6f4e37; font: 38px Georgia, serif; text-align: center; }
+        label { display: grid; gap: 7px; margin: 18px 0; font-size: 13px; font-weight: bold; }
+        input, select, textarea { width: 100%; padding: 13px; border: 1px solid #d7c7bb; border-radius: 10px; outline: 0; }
+        input:focus, select:focus, textarea:focus { border-color: #6f4e37; }
+        .invalid { border-color: #b8322a; background: #fff6f5; }
+        button { width: 100%; padding: 14px; border: 0; border-radius: 30px; background: #6f4e37; color: white; font-weight: bold; cursor: pointer; }
+        #message { min-height: 24px; margin-bottom: 0; color: #7a392e; text-align: center; }
+    </style>
+</head>
+<body>
+    <form id="coffeeForm" novalidate>
+        <h1>Reserve a Table</h1>
+        <label>Name<input type="text" id="name" placeholder="Your full name" required></label>
+        <label>Email<input type="email" id="email" placeholder="you@example.com" required></label>
+        <label>Number of guests<select id="guests" required><option value="">Select guests</option><option>1</option><option>2</option><option>3</option><option>4</option></select></label>
+        <label>Message<textarea id="notes" rows="3" placeholder="Any special request?"></textarea></label>
+        <button type="submit">Submit reservation</button>
+        <p id="message" role="status"></p>
+    </form>
+    <script>
+        const form = document.getElementById("coffeeForm");
+        form.addEventListener("submit", event => {
+            event.preventDefault();
+            const required = [...form.querySelectorAll("[required]")];
+            required.forEach(field => field.classList.toggle("invalid", !field.checkValidity()));
+            const invalid = required.find(field => !field.checkValidity());
+            if (invalid) { document.getElementById("message").textContent = "Please complete every required field correctly."; invalid.focus(); return; }
+            document.getElementById("message").textContent = `Thank you, ${document.getElementById("name").value}! Your reservation request was submitted.`;
+            form.reset(); required.forEach(field => field.classList.remove("invalid"));
+        });
+        form.addEventListener("input", event => event.target.classList.remove("invalid"));
+    </script>
+</body>
+</html>

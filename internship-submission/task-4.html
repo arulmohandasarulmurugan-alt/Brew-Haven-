@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Task 4 - JavaScript Theme Changer</title>
+    <style>
+        :root { --background: #f5ebe0; --accent: #6f4e37; }
+        * { box-sizing: border-box; }
+        body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 20px; background: var(--background); color: #33241d; font-family: Arial, sans-serif; transition: background .4s ease; }
+        .panel { max-width: 580px; padding: 48px; border-radius: 24px; background: rgba(255,255,255,.82); text-align: center; box-shadow: 0 20px 60px rgba(60,35,20,.14); }
+        h1 { margin: 12px 0; color: var(--accent); font-family: Georgia, serif; font-size: 45px; }
+        p { color: #6e5d53; line-height: 1.7; }
+        button { margin-top: 18px; padding: 14px 25px; border: 0; border-radius: 999px; background: var(--accent); color: white; font-weight: bold; cursor: pointer; }
+        button:hover { transform: translateY(-2px); }
+    </style>
+</head>
+<body>
+    <main class="panel">
+        <div aria-hidden="true" style="font-size:64px">☕</div>
+        <h1>Brew Haven</h1>
+        <p id="themeName">Current mood: Espresso</p>
+        <button id="themeButton" type="button">Change color theme</button>
+    </main>
+    <script>
+        const themes = [
+            { name: "Espresso", background: "#f5ebe0", accent: "#6f4e37" },
+            { name: "Sage", background: "#e9edc9", accent: "#596b47" },
+            { name: "Caramel", background: "#faedcd", accent: "#b05f32" },
+            { name: "Blush", background: "#f2d5cf", accent: "#8c4a46" }
+        ];
+        let currentTheme = 0;
+        document.getElementById("themeButton").addEventListener("click", () => {
+            currentTheme = (currentTheme + 1) % themes.length;
+            const theme = themes[currentTheme];
+            document.documentElement.style.setProperty("--background", theme.background);
+            document.documentElement.style.setProperty("--accent", theme.accent);
+            document.getElementById("themeName").textContent = `Current mood: ${theme.name}`;
+        });
+    </script>
+</body>
+</html>
