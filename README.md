@@ -2,6 +2,8 @@
 
 A responsive internship showcase website combining HTML, CSS, JavaScript, API loading, form validation, theme switching, dialogs, and locally hosted visual assets.
 
+The official eight-task Cognifyz submission is available in `cognifyz-internship`, grouped exactly by the four levels in the provided PDF.
+
 ## Run locally
 
 Open `index.html` directly, or run a local server:

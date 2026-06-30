@@ -1,19 +1,21 @@
 # Internship Submission Guide
 
-## Submit these exact eight files
+## Official Cognifyz submission
 
-The `internship-submission` folder contains exactly eight independent files:
+Submit the `cognifyz-internship` folder. It follows the official Front-End Development PDF and contains all eight tasks grouped into four levels.
 
-1. `task-1.html` — semantic HTML, headings, links, and inline SVG image
-2. `task-2.html` — visual styling with inline CSS
-3. `task-3.html` — responsive Flexbox cards and media query
-4. `task-4.html` — JavaScript color-theme changer
-5. `task-5.html` — Fetch API reviews with offline fallback
-6. `task-6.html` — validated interactive reservation form
-7. `task-7.html` — responsive Bootstrap navigation, cards, and modal
-8. `task-8.html` — compiled SCSS-style component design
+The brief asks for eight **tasks**, not eight physical files. Some tasks require separate supporting files:
 
-Every task is standalone: open any HTML file directly in a browser.
+1. Task 1 — `index.html` and a local image
+2. Task 2 — `index.html` with inline CSS
+3. Task 3 — `index.html` and separate `styles.css`
+4. Task 4 — `index.html` with an interactive JavaScript button
+5. Task 5 — `index.html` and separate `script.js`
+6. Task 6 — `index.html`, `styles.css`, and `script.js`
+7. Task 7 — `index.html` using Bootstrap components
+8. Task 8 — `index.html`, source `styles.scss`, and compiled `styles.css`
+
+Open the `index.html` inside each task folder to demonstrate it.
 
 ## Showcase website
 

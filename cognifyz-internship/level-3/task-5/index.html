@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>API Integration</title>
+    <style>
+        * { box-sizing: border-box; }
+        body { margin: 0; padding: 65px 20px; background: #f5ebe0; color: #38271f; font-family: Arial, sans-serif; }
+        header { max-width: 900px; margin: 0 auto 38px; text-align: center; }
+        h1 { margin: 10px; color: #6f4e37; font: 50px Georgia, serif; }
+        #status { color: #746158; }
+        button { padding: 12px 20px; border: 0; border-radius: 30px; background: #6f4e37; color: white; cursor: pointer; }
+        #reviews { display: grid; max-width: 1050px; margin: auto; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 20px; }
+        .review { padding: 26px; border-radius: 18px; background: white; box-shadow: 0 12px 35px rgba(65,40,25,.1); }
+        .review h2 { color: #6f4e37; font: 22px Georgia, serif; text-transform: capitalize; }
+        .review p { color: #705d52; line-height: 1.65; }
+        .stars { color: #c7743b; letter-spacing: 3px; }
+    </style>
+</head>
+<body>
+    <header><p class="stars">★★★★★</p><h1>Customer Reviews API</h1><p id="status">Loading data from JSONPlaceholder...</p><button id="reload" type="button">Load new reviews</button></header>
+    <main id="reviews" aria-live="polite"></main>
+    <script src="script.js"></script>
+</body>
+</html>
+

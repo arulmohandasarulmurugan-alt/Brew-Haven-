@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Interactive Background Button</title>
+    <style>
+        :root { --page-color: #f5ebe0; --accent: #6f4e37; }
+        * { box-sizing: border-box; }
+        body { min-height: 100vh; margin: 0; display: grid; place-items: center; padding: 20px; background-color: var(--page-color); color: #35251e; font-family: Arial, sans-serif; transition: background-color .4s ease; }
+        main { max-width: 600px; padding: 50px; border-radius: 25px; background: rgba(255,255,255,.86); text-align: center; box-shadow: 0 20px 60px rgba(60,35,20,.14); }
+        h1 { color: var(--accent); font: 48px Georgia, serif; }
+        p { color: #6f5b50; line-height: 1.7; }
+        button { padding: 14px 25px; border: 0; border-radius: 30px; background: var(--accent); color: white; font-weight: bold; cursor: pointer; }
+    </style>
+</head>
+<body>
+    <main>
+        <div style="font-size:65px" aria-hidden="true">☕</div>
+        <h1>Interactive Button</h1>
+        <p id="colorName">Current background: Cream</p>
+        <button id="changeColor" type="button">Change background color</button>
+    </main>
+
+    <script>
+        const colors = [
+            { name: "Cream", value: "#f5ebe0" },
+            { name: "Caramel", value: "#d4a373" },
+            { name: "Vanilla", value: "#faedcd" },
+            { name: "Sage", value: "#e9edc9" },
+            { name: "Mist", value: "#d8e2dc" }
+        ];
+        let colorIndex = 0;
+
+        document.getElementById("changeColor").addEventListener("click", () => {
+            colorIndex = (colorIndex + 1) % colors.length;
+            document.documentElement.style.setProperty("--page-color", colors[colorIndex].value);
+            document.getElementById("colorName").textContent = `Current background: ${colors[colorIndex].name}`;
+        });
+    </script>
+</body>
+</html>
+
