@@ -1,0 +1,23 @@
+$coffee-color: #6f4e37;
+$bg-color: #f5ebe0;
+
+body {
+    background-color: $bg-color;
+    font-family: Arial, sans-serif;
+}
+
+h1 {
+    color: $coffee-color;
+    text-align: center;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    margin: 20px;
+    border-radius: 10px;
+
+    h3 {
+        color: $coffee-color;
+    }
+}

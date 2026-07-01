@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brew Haven Coffee Masterclass — practical coffee courses taught by working baristas.">
+    <meta name="theme-color" content="#17110d">
+    <title>Brew Haven | Coffee Masterclass</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+
+    <header class="site-header" id="siteHeader">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Brew Haven home">
+                <span class="brand-mark" aria-hidden="true">
+                    <svg viewBox="0 0 32 32" role="img"><path d="M7 11h16v7a8 8 0 0 1-8 8 8 8 0 0 1-8-8v-7Zm16 2h2a4 4 0 0 1 0 8h-3.2M11 7c0-2 2-2 2-4m4 4c0-2 2-2 2-4"/></svg>
+                </span>
+                <span><strong>Brew Haven</strong><small>Coffee Academy</small></span>
+            </a>
+
+            <button class="nav-toggle" id="navToggle" type="button" aria-expanded="false" aria-controls="navMenu" aria-label="Open menu">
+                <span></span><span></span><span></span>
+            </button>
+
+            <div class="nav-menu" id="navMenu">
+                <a class="nav-link active" href="#home">Home</a>
+                <a class="nav-link" href="#masterclasses">Masterclasses</a>
+                <a class="nav-link" href="#experience">Experience</a>
+                <a class="nav-link" href="#reviews">Stories</a>
+                <a class="nav-link" href="#faq">FAQ</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="icon-button" id="themeButton" type="button" aria-label="Change color theme" title="Change theme">
+                    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9c0-1.1-.9-2-2-2h-1.2c-.7 0-1.2-.6-1.2-1.2 0-.4.2-.8.5-1.1l.8-.8A2 2 0 0 0 16.5 3H12Z"/><circle cx="7.5" cy="11" r="1"/><circle cx="10" cy="7" r="1"/><circle cx="7.5" cy="15" r="1"/></svg>
+                </button>
+                <a class="button button-small" href="#enroll">Join a class</a>
+            </div>
+        </nav>
+    </header>
+
+    <main id="main-content">
+        <section class="hero" id="home">
+            <div class="hero-image" role="img" aria-label="Barista teaching latte art to a small coffee workshop"></div>
+            <div class="hero-overlay"></div>
+            <div class="container hero-content">
+                <div class="hero-copy reveal">
+                    <p class="eyebrow light"><span></span> Hands-on coffee education</p>
+                    <h1>Make coffee worth <em>remembering.</em></h1>
+                    <p class="hero-lead">Learn the craft, science, and quiet confidence behind an exceptional cup — guided by working baristas in small, practical classes.</p>
+                    <div class="hero-actions">
+                        <a class="button" href="#masterclasses">Explore masterclasses <span aria-hidden="true">↗</span></a>
+                        <button class="text-button light" id="previewButton" type="button">
+                            <span class="play-icon" aria-hidden="true">▶</span> Watch the experience
+                        </button>
+                    </div>
+                    <div class="hero-trust" aria-label="Student rating">
+                        <div class="avatar-stack" aria-hidden="true"><span>AM</span><span>JR</span><span>SK</span></div>
+                        <div><span class="stars">★★★★★</span><p>Loved by 2,400+ coffee learners</p></div>
+                    </div>
+                </div>
+
+                <aside class="cohort-card reveal" aria-label="Next workshop details">
+                    <p class="cohort-label">Next live workshop</p>
+                    <div class="cohort-date"><strong>12</strong><span>AUG<br>2026</span></div>
+                    <h2>Espresso Foundations</h2>
+                    <p>Bengaluru Studio · 10:00 AM</p>
+                    <div class="cohort-footer"><span><i></i> 6 seats remaining</span><button class="link-button course-enroll" data-course="Espresso Foundations">Reserve seat →</button></div>
+                </aside>
+            </div>
+            <a class="scroll-cue" href="#masterclasses" aria-label="Scroll to masterclasses"><span></span> Scroll to discover</a>
+        </section>
+
+        <section class="proof-strip" aria-label="Academy highlights">
+            <div class="container proof-grid">
+                <div><strong>4.9</strong><span>Average learner rating</span></div>
+                <div><strong>12+</strong><span>Years behind the bar</span></div>
+                <div><strong>24</strong><span>Small-group workshops</span></div>
+                <div><strong>100%</strong><span>Hands-on learning</span></div>
+            </div>
+        </section>
+
+        <section class="section courses" id="masterclasses">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div><p class="eyebrow"><span></span> Learn by doing</p><h2>Choose your <em>masterclass</em></h2></div>
+                    <p>Focused classes for every stage of your coffee journey. Equipment, beans, and a take-home guide are included.</p>
+                </div>
+
+                <div class="course-filters reveal" role="group" aria-label="Filter masterclasses">
+                    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All classes</button>
+                    <button class="filter-button" type="button" data-filter="beginner" aria-pressed="false">Beginner</button>
+                    <button class="filter-button" type="button" data-filter="intermediate" aria-pressed="false">Intermediate</button>
+                </div>
+
+                <div class="course-grid">
+                    <article class="course-card reveal" data-level="beginner">
+                        <div class="course-image"><img src="assets/hero-masterclass.jpg" alt="Barista teaching an espresso workshop"><span class="course-tag">Bestseller</span></div>
+                        <div class="course-body">
+                            <div class="course-meta"><span>Beginner</span><span>3 hours</span><span>8 seats</span></div>
+                            <h3>Espresso Foundations</h3>
+                            <p>Dial in a grinder, pull balanced shots, and understand why every variable matters.</p>
+                            <div class="course-bottom"><strong>₹2,499 <small>/ person</small></strong><button class="round-button course-details" type="button" data-course="espresso" aria-label="View Espresso Foundations details">↗</button></div>
+                        </div>
+                    </article>
+
+                    <article class="course-card featured reveal" data-level="intermediate">
+                        <div class="course-image"><img src="assets/latte-art.jpg" alt="Rosetta latte art being poured"><span class="course-tag">Most popular</span></div>
+                        <div class="course-body">
+                            <div class="course-meta"><span>Intermediate</span><span>4 hours</span><span>6 seats</span></div>
+                            <h3>Latte Art Essentials</h3>
+                            <p>Texture silky milk and pour the heart, tulip, and rosetta with repeatable technique.</p>
+                            <div class="course-bottom"><strong>₹2,999 <small>/ person</small></strong><button class="round-button course-details" type="button" data-course="latte" aria-label="View Latte Art Essentials details">↗</button></div>
+                        </div>
+                    </article>
+
+                    <article class="course-card reveal" data-level="beginner">
+                        <div class="course-image"><img src="assets/pour-over.jpg" alt="Specialty coffee being brewed with a pour-over dripper"><span class="course-tag">New</span></div>
+                        <div class="course-body">
+                            <div class="course-meta"><span>Beginner</span><span>2.5 hours</span><span>10 seats</span></div>
+                            <h3>The Slow Brew Lab</h3>
+                            <p>Master grind size, water, bloom, and recipes for bright, beautiful filter coffee.</p>
+                            <div class="course-bottom"><strong>₹1,999 <small>/ person</small></strong><button class="round-button course-details" type="button" data-course="brew" aria-label="View Slow Brew Lab details">↗</button></div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section experience" id="experience">
+            <div class="container experience-grid">
+                <div class="experience-image reveal">
+                    <img src="assets/latte-art.jpg" alt="A close view of a barista pouring latte art">
+                    <button class="video-card" id="experiencePreview" type="button" aria-label="Play masterclass preview">
+                        <span class="play-icon large" aria-hidden="true">▶</span><span><small>See inside a class</small><strong>Watch 01:24 preview</strong></span>
+                    </button>
+                </div>
+                <div class="experience-copy reveal">
+                    <p class="eyebrow light"><span></span> A better way to learn</p>
+                    <h2>From curious to <em>confident.</em></h2>
+                    <p class="experience-lead">No crowded lecture halls. You learn at the machine, taste every adjustment, and leave with a method you can repeat at home.</p>
+                    <ol class="learning-steps">
+                        <li><span>01</span><div><h3>Watch the craft</h3><p>Your instructor demonstrates the technique and explains the “why”.</p></div></li>
+                        <li><span>02</span><div><h3>Practice with guidance</h3><p>Work at your own station with real-time, personal feedback.</p></div></li>
+                        <li><span>03</span><div><h3>Take the ritual home</h3><p>Leave with recipes, notes, and confidence to keep improving.</p></div></li>
+                    </ol>
+                    <a class="button button-cream" href="#enroll">Find your class</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="section stories" id="reviews">
+            <div class="container">
+                <div class="section-heading reveal">
+                    <div><p class="eyebrow"><span></span> Learner stories</p><h2>Good coffee. <em>Real progress.</em></h2></div>
+                    <button class="text-button" id="loadReviews" type="button">Load fresh reviews <span aria-hidden="true">↻</span></button>
+                </div>
+                <div class="review-grid" id="reviewGrid" aria-live="polite">
+                    <article class="review-card reveal"><div class="review-top"><span class="stars">★★★★★</span><span class="quote-mark">“</span></div><blockquote>I stopped guessing. The espresso class helped me understand exactly what to change, and my home coffee improved the very next morning.</blockquote><div class="reviewer"><span>AN</span><div><strong>Ananya N.</strong><small>Espresso Foundations</small></div></div></article>
+                    <article class="review-card reveal"><div class="review-top"><span class="stars">★★★★★</span><span class="quote-mark">“</span></div><blockquote>Patient teaching, beautiful space, and so much practice time. I finally poured a rosetta I was proud to photograph.</blockquote><div class="reviewer"><span>RK</span><div><strong>Rahul K.</strong><small>Latte Art Essentials</small></div></div></article>
+                    <article class="review-card reveal"><div class="review-top"><span class="stars">★★★★★</span><span class="quote-mark">“</span></div><blockquote>The small group made all the difference. Every question was answered and the take-home brew guide is genuinely useful.</blockquote><div class="reviewer"><span>MS</span><div><strong>Meera S.</strong><small>The Slow Brew Lab</small></div></div></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section enrollment" id="enroll">
+            <div class="container enrollment-grid">
+                <div class="enrollment-copy reveal">
+                    <p class="eyebrow"><span></span> Your seat at the bar</p>
+                    <h2>Ready to brew with <em>purpose?</em></h2>
+                    <p>Tell us where you are in your coffee journey. We’ll confirm availability and send your class details within one working day.</p>
+                    <div class="contact-points">
+                        <a href="mailto:hello@brewhaven.example"><span>✉</span><div><small>Email us</small><strong>hello@brewhaven.example</strong></div></a>
+                        <a href="tel:+918012345678"><span>⌕</span><div><small>Studio</small><strong>Indiranagar, Bengaluru</strong></div></a>
+                    </div>
+                </div>
+
+                <form class="enrollment-form reveal" id="enrollmentForm" novalidate>
+                    <div class="form-row">
+                        <label>First name<input type="text" id="name" name="name" placeholder="Your name" autocomplete="given-name" required></label>
+                        <label>Email address<input type="email" id="email" name="email" placeholder="you@example.com" autocomplete="email" required></label>
+                    </div>
+                    <label>Choose a masterclass<select id="course" name="course" required><option value="">Select a class</option><option>Espresso Foundations</option><option>Latte Art Essentials</option><option>The Slow Brew Lab</option></select></label>
+                    <label>Your experience<select id="experienceLevel" name="experience" required><option value="">Select your level</option><option>Just getting started</option><option>Enthusiastic home brewer</option><option>Working in coffee</option></select></label>
+                    <label>Anything we should know?<textarea id="notes" name="notes" rows="3" placeholder="Questions, preferred dates, accessibility needs..."></textarea></label>
+                    <label class="check-label"><input type="checkbox" id="consent" required><span>I agree to be contacted about this class enquiry.</span></label>
+                    <button class="button form-submit" type="submit">Request my seat <span aria-hidden="true">→</span></button>
+                    <p class="form-message" id="formMessage" role="status"></p>
+                </form>
+            </div>
+        </section>
+
+        <section class="section faq" id="faq">
+            <div class="container faq-grid">
+                <div class="faq-heading reveal"><p class="eyebrow"><span></span> Before you visit</p><h2>A few useful <em>answers.</em></h2><p>Still curious? Email us and a real person from the studio will reply.</p></div>
+                <div class="accordion reveal">
+                    <details open><summary>Do I need any coffee experience?<span>+</span></summary><p>No. Espresso Foundations and The Slow Brew Lab start from first principles. Latte Art Essentials is best after you understand basic espresso and milk steaming.</p></details>
+                    <details><summary>What is included in the class fee?<span>+</span></summary><p>All beans, milk, professional equipment, tasting samples, your printed workbook, and a certificate of completion are included.</p></details>
+                    <details><summary>Can I reschedule my booking?<span>+</span></summary><p>Yes. Let us know at least 48 hours before your class and we will move your seat to the next available date at no charge.</p></details>
+                    <details><summary>Are private group sessions available?<span>+</span></summary><p>Yes. We host private sessions for teams, celebrations, and hospitality groups of up to 12 people.</p></details>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-grid">
+            <div><a class="brand footer-brand" href="#home"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M7 11h16v7a8 8 0 0 1-8 8 8 8 0 0 1-8-8v-7Zm16 2h2a4 4 0 0 1 0 8h-3.2M11 7c0-2 2-2 2-4m4 4c0-2 2-2 2-4"/></svg></span><span><strong>Brew Haven</strong><small>Coffee Academy</small></span></a><p>Helping curious people make better coffee, one thoughtful cup at a time.</p></div>
+            <div><h2>Explore</h2><a href="#masterclasses">Masterclasses</a><a href="#experience">The experience</a><a href="#reviews">Learner stories</a></div>
+            <div><h2>Visit</h2><p>18, 12th Main<br>Indiranagar, Bengaluru</p><p>Tue–Sun · 9 AM–6 PM</p></div>
+            <div><h2>Stay curious</h2><p>Monthly brew notes, new classes, no noise.</p><form class="newsletter" id="newsletterForm"><label class="sr-only" for="newsletterEmail">Email address</label><input id="newsletterEmail" type="email" placeholder="Email address" required><button type="submit" aria-label="Subscribe">→</button></form></div>
+        </div>
+        <div class="container footer-bottom"><p>© <span id="currentYear"></span> Brew Haven Coffee Academy. Internship showcase project.</p><div><a href="#faq">Privacy</a><a href="#faq">Terms</a></div></div>
+    </footer>
+
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <dialog class="modal" id="courseModal" aria-labelledby="modalTitle">
+        <button class="modal-close" type="button" data-close-modal aria-label="Close">×</button>
+        <p class="eyebrow"><span></span> Masterclass details</p>
+        <h2 id="modalTitle"></h2>
+        <p id="modalDescription"></p>
+        <div class="modal-facts" id="modalFacts"></div>
+        <h3>You will learn</h3>
+        <ul id="modalLessons"></ul>
+        <button class="button modal-enroll" id="modalEnroll" type="button">Choose this class →</button>
+    </dialog>
+
+    <dialog class="modal preview-modal" id="previewModal" aria-labelledby="previewTitle">
+        <button class="modal-close" type="button" data-close-preview aria-label="Close">×</button>
+        <div class="preview-visual"><img src="assets/hero-masterclass.jpg" alt="Coffee masterclass workshop"><span class="play-icon huge" aria-hidden="true">▶</span></div>
+        <div class="preview-copy"><p class="eyebrow"><span></span> Inside Brew Haven</p><h2 id="previewTitle">Small classes. Big breakthroughs.</h2><p>A focused, welcoming studio where questions are encouraged and every learner gets time at the machine.</p><button class="button preview-enroll" type="button">Book the experience →</button></div>
+    </dialog>
+
+    <script src="script.js"></script>
+</body>
+</html>
